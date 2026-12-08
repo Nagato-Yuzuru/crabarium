@@ -2,7 +2,7 @@
 node = "24.23.0"
 pnpm = "12.25.1"
 actionlint = "1.7.12"
-prek = "0.5.12"
+prek = "0.6.0"
 git-cliff = "2.14.2"
 
 [settings]
